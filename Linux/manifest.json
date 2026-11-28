@@ -1,14 +1,14 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "exe": "Project Reboot.x86_64",
   "files": [
     {
       "path": "GameAssembly.so",
-      "size": 68963080,
-      "sha256": "c2428f609ce82f3bbfa1b41c80b59994e450d9c36e660bc8b2ae5e2d9a46952b",
+      "size": 69030792,
+      "sha256": "011ad2842a70f69881e3bdef90cfde6cc88c4f306561124fbf02f14f038def20",
       "packed": {
-        "size": 14674723,
-        "sha256": "e14a76633df23b009da91b249a0495d5b332d62c8d23aaae17cec4f60250ee5b"
+        "size": 14690761,
+        "sha256": "4a3323ce2e8dd2ce20cb0cb531ae1308eba507f39bc37fce691e4ce0db823d17"
       }
     },
     {
@@ -22,17 +22,17 @@
     },
     {
       "path": "Project Reboot_Data/Plugins/lib_burst_generated.so",
-      "size": 142848,
-      "sha256": "b7a16bdbd189a6f99f732260f1bf5559648e1f487b3ebfd46528d7f6f36b139d",
+      "size": 142864,
+      "sha256": "304953ab7f641a6cc981ec2886ec62e0dbd04b319695576ee6dd85053d1f27b4",
       "packed": {
-        "size": 27882,
-        "sha256": "18068f33e61996bbd7469b124b46a7cb94a61c1e9d5dd9315e1301e388fb5666"
+        "size": 27881,
+        "sha256": "aee318a676403e8445f72de11939f5ca67caaf89d78295c6d61698806bf6d024"
       }
     },
     {
       "path": "Project Reboot_Data/Resources/UnityPlayer.png",
-      "size": 18623,
-      "sha256": "2a968b631e0e546c2081cac9c9e83d61c9b0a10830f754ff16aa3661fe2106b6"
+      "size": 16109,
+      "sha256": "43f8f8ddecda7d17cc8b87ec6d57cda409ab5d2f375c1e3ab448671e35d3168d"
     },
     {
       "path": "Project Reboot_Data/Resources/unity default resources",
@@ -87,28 +87,28 @@
     {
       "path": "Project Reboot_Data/boot.config",
       "size": 151,
-      "sha256": "9bd698595bbe1aa72851a528917906caab67e4a215a80aca06581ee7f558333a",
+      "sha256": "ee6b3a79bf5f6efd4895bad6cbebef6b7cfff7810f9d3768ad69f1d0df055fac",
       "packed": {
         "size": 129,
-        "sha256": "2a88c3854d6120f11c07f421c419634b121a562501906c9b7af5787eeed420ac"
+        "sha256": "959078268e816f260b36c438ed27f18434bac7ba0616059cd2266b8773e245a3"
       }
     },
     {
       "path": "Project Reboot_Data/data.unity3d",
-      "size": 71063717,
-      "sha256": "b7b60e757e4b29e48686a7393571a64134e47e6827fe005e0db82820a0a04388",
+      "size": 67476131,
+      "sha256": "837d007f07c36331afe32fe7a36d81fc6d19ca10e892b29b6d6782d41910744f",
       "packed": {
-        "size": 47019255,
-        "sha256": "bb3ac8475e9fe8f1cedb6baf00800ba94b480b75db6f31efee4d1ff62633371c"
+        "size": 44307937,
+        "sha256": "787875ea6898e4a2f60ba7d95122714300360166a199565cb556b8799f86f8db"
       }
     },
     {
       "path": "Project Reboot_Data/il2cpp_data/Metadata/global-metadata.dat",
-      "size": 9819128,
-      "sha256": "533d39d9071c4878d2f2fcff36a8548a96894072644a845e7e3fde3f0652e76e",
+      "size": 9833696,
+      "sha256": "443d113f81eee9ddd16d488ea0e65f0064741406dbcfca55ab3ca8b2c978f8e3",
       "packed": {
-        "size": 3869611,
-        "sha256": "6ce92dc349459f76833a6e2a3a23604a3c2b7f928b625e185faef88611c4064f"
+        "size": 3883720,
+        "sha256": "4e89c01681c1cbf8c6926df9829955c422f46f4651c94c5b624b776d131ed8ef"
       }
     },
     {
@@ -140,8 +140,8 @@
     },
     {
       "path": "Project Reboot_Data/resources.resource",
-      "size": 14999200,
-      "sha256": "bb9f288e868285e7ceade89c391d93c5956e864c08c9e184c0a61e9f6a217b6f"
+      "size": 15012032,
+      "sha256": "8c8c781734453efeb9888c78f19746a6fa0089b89f79ff932e1faafae8d93f34"
     },
     {
       "path": "Project Reboot_Data/sharedassets0.resource",
@@ -151,10 +151,10 @@
     {
       "path": "UnityPlayer.so",
       "size": 39116040,
-      "sha256": "a1d496045f73eb117cd7e5b821775bd5ae666fbedaec77c63bd13f5842129b1b",
+      "sha256": "8a3d9b8934ed5ca732c0bd1087ec8e7787162e5bfeb7f73b2ed648b96f9e8013",
       "packed": {
-        "size": 12338434,
-        "sha256": "4a593e4aaf23ab60159ba7cf8eea737635f3b144e3b1fe18e0974ded1eb2e4da"
+        "size": 12338382,
+        "sha256": "8b1d109d75751e9807bcf98a350da9034782d3934de85353a5227a56ff6e5354"
       }
     },
     {
