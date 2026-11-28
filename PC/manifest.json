@@ -1,5 +1,5 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "exe": "Project Reboot.exe",
   "files": [
     {
@@ -13,29 +13,29 @@
     },
     {
       "path": "GameAssembly.dll",
-      "size": 43843584,
-      "sha256": "03e872f1303aa9fdef2ba4d45f0152116986fb25aba89b80a67700851c6ec80a",
+      "size": 43907072,
+      "sha256": "96c6daa8622bbff51101f1a8b001eb91191a1be0c381bb45f16ce0754f52f543",
       "packed": {
-        "size": 12428655,
-        "sha256": "a854ff78464b862c25e399c8a6a78c00ab22a19dead6b3fb46b76f74b3a0b723"
+        "size": 12459058,
+        "sha256": "584f89a79529316a53539c42f82c4f4777d876e96c4428afe556121b408a98ef"
       }
     },
     {
       "path": "Project Reboot.exe",
       "size": 672256,
-      "sha256": "b39684f6bfd0b3536146657a16e84cd1dfbbcb08510e784944e597cad03fb338",
+      "sha256": "e7705933dab5c5c3d970ae1ff710e3da834abcc5a080ee43d7585c9a8e66e76f",
       "packed": {
-        "size": 237679,
-        "sha256": "8b5436edfcd159bed2631566ef80d0638ce9aaaa11cf072e9c3fbacf17a094f9"
+        "size": 170766,
+        "sha256": "78c6377049035051fba1e69869ee2406fb5a44277aff1c376e72948e6275d1c3"
       }
     },
     {
       "path": "Project Reboot_Data/Plugins/x86_64/lib_burst_generated.dll",
       "size": 63488,
-      "sha256": "9a4e8f0f45eea54f06da2709a5a38c0db9a44831ba9193fa30bb015f340bcfba",
+      "sha256": "713d753424fd5491a596679c43cc01b5c50110d9d19aed5499cb38b4507434ee",
       "packed": {
-        "size": 19163,
-        "sha256": "549d072e7649b459fae568420dc44a905e229f97ce9f90b9e48883c674fb6dca"
+        "size": 19166,
+        "sha256": "a5c57b8c4c4f648807aa77b21697dc25fc1ce506ecb71b2e55d1ce4fbef40795"
       }
     },
     {
@@ -91,28 +91,28 @@
     {
       "path": "Project Reboot_Data/boot.config",
       "size": 151,
-      "sha256": "de00df9d6dc05c97a860691ba5e2ae618690fa10cf0b842359bbf00da6fb34fe",
+      "sha256": "9ce0a8e2298846f5be1cecb72e9b64a1340aaaaf3ad58d7493cb9dc05a0c8550",
       "packed": {
-        "size": 128,
-        "sha256": "e67d9609073c0fd76bc35cd9c060050e4719fddee1c813bc05f4b044e3542de3"
+        "size": 132,
+        "sha256": "eb09e5484eedecb741fbdf39a518998ee680bdada8af01f1e5020a5d3eb0fd40"
       }
     },
     {
       "path": "Project Reboot_Data/data.unity3d",
-      "size": 70924382,
-      "sha256": "f86a662651c538ece85e102a2e10f53bff401377b110e06596974090591e1e72",
+      "size": 67387157,
+      "sha256": "2e79322ec066b0443bc7de4e4c723aeeae969eba9f0e0368f4b41a826a7e28dc",
       "packed": {
-        "size": 46925715,
-        "sha256": "9af076d17950c975e59aee87c93f265e4645ddd794e7c5986a944201a48a323d"
+        "size": 44230722,
+        "sha256": "126466f09741b5e91316ea42103fe9588c0d4f8e88d564860b220c6014aa4cdc"
       }
     },
     {
       "path": "Project Reboot_Data/il2cpp_data/Metadata/global-metadata.dat",
-      "size": 9896164,
-      "sha256": "640f3a912be81a21837cfc35538e7b5ec9bd3f5e041cac77cbe2715e8fd9ead0",
+      "size": 9911232,
+      "sha256": "8c9756f5c9860cb90cbe0e80012b6bf424b0c13fb99e138f542eb0a9d116f5e3",
       "packed": {
-        "size": 3901047,
-        "sha256": "3d79bd4699666c14b63ba89a39f0b9f99a173a8cd8292e45005391161417f212"
+        "size": 3918994,
+        "sha256": "414005e5c2667aea4a74cfb2b7b076884dfcce1c0c77a47ce9a04ecef4e3d185"
       }
     },
     {
@@ -144,8 +144,8 @@
     },
     {
       "path": "Project Reboot_Data/resources.resource",
-      "size": 14999200,
-      "sha256": "bb9f288e868285e7ceade89c391d93c5956e864c08c9e184c0a61e9f6a217b6f"
+      "size": 15012032,
+      "sha256": "8c8c781734453efeb9888c78f19746a6fa0089b89f79ff932e1faafae8d93f34"
     },
     {
       "path": "Project Reboot_Data/sharedassets0.resource",
@@ -155,10 +155,10 @@
     {
       "path": "UnityPlayer.dll",
       "size": 33622960,
-      "sha256": "080986e185a12e2e0d2ab910db1443269427ac1eb432bbf858b77e7af2ca47dd",
+      "sha256": "f2c3408598cb56f509441ec7461bfa9fb9b23b642b5be3e8a4017e6b04f6e061",
       "packed": {
-        "size": 11689530,
-        "sha256": "4a16a7efaa36e68e5a90cd6084b7b2bb14835429df5810c640361c49218d92c3"
+        "size": 11689513,
+        "sha256": "82d4673d9bc8f8ea02f10dbfc539451dee21ca10c57925956027acde3d1c2658"
       }
     },
     {
