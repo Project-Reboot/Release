@@ -1,5 +1,5 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "exe": "Project Reboot.exe",
   "files": [
     {
@@ -13,11 +13,11 @@
     },
     {
       "path": "GameAssembly.dll",
-      "size": 43907072,
-      "sha256": "96c6daa8622bbff51101f1a8b001eb91191a1be0c381bb45f16ce0754f52f543",
+      "size": 43904000,
+      "sha256": "8d13117e0b1e27cb17edaccd49178b5a6b990c026d30987db33b6c2b1828c711",
       "packed": {
-        "size": 12459058,
-        "sha256": "584f89a79529316a53539c42f82c4f4777d876e96c4428afe556121b408a98ef"
+        "size": 12440439,
+        "sha256": "680c4635ec12ef1d59242fc7553465adcb1a094493df090a50eb438a13cabafe"
       }
     },
     {
@@ -91,28 +91,28 @@
     {
       "path": "Project Reboot_Data/boot.config",
       "size": 151,
-      "sha256": "9ce0a8e2298846f5be1cecb72e9b64a1340aaaaf3ad58d7493cb9dc05a0c8550",
+      "sha256": "ee65cb8e4f511d6529a93c095caed3fea68078dc74c22d64d9547d317f6a36c9",
       "packed": {
-        "size": 132,
-        "sha256": "eb09e5484eedecb741fbdf39a518998ee680bdada8af01f1e5020a5d3eb0fd40"
+        "size": 127,
+        "sha256": "0f94bd45ef4653321ed680e5aa360b5ebad5a1f99d2f5812b480687932c7b8ba"
       }
     },
     {
       "path": "Project Reboot_Data/data.unity3d",
-      "size": 67387157,
-      "sha256": "2e79322ec066b0443bc7de4e4c723aeeae969eba9f0e0368f4b41a826a7e28dc",
+      "size": 67795828,
+      "sha256": "4b365215481974b19f181bf8155e22a36411d1b6de5fa2e54d610e0bbcd47c51",
       "packed": {
-        "size": 44230722,
-        "sha256": "126466f09741b5e91316ea42103fe9588c0d4f8e88d564860b220c6014aa4cdc"
+        "size": 44473488,
+        "sha256": "5b240070c872b1de8ffd2d8562d2218461d5e3c78317eb9aeae8806e96809984"
       }
     },
     {
       "path": "Project Reboot_Data/il2cpp_data/Metadata/global-metadata.dat",
-      "size": 9911232,
-      "sha256": "8c9756f5c9860cb90cbe0e80012b6bf424b0c13fb99e138f542eb0a9d116f5e3",
+      "size": 9910572,
+      "sha256": "86fea1ff73fc2a49dfb13f10bdeef1db8a394fc0dcf93c38bac268483de31c9e",
       "packed": {
-        "size": 3918994,
-        "sha256": "414005e5c2667aea4a74cfb2b7b076884dfcce1c0c77a47ce9a04ecef4e3d185"
+        "size": 3923979,
+        "sha256": "cfb48fe793a4223d0ecea9b846de533cb18d37347420707730adc455579cb411"
       }
     },
     {
@@ -144,8 +144,8 @@
     },
     {
       "path": "Project Reboot_Data/resources.resource",
-      "size": 15012032,
-      "sha256": "8c8c781734453efeb9888c78f19746a6fa0089b89f79ff932e1faafae8d93f34"
+      "size": 15015264,
+      "sha256": "a2820ecbb0dbffd7a828077ef2c00719bd7de66c2bcc46d54f11cd11148c5ef2"
     },
     {
       "path": "Project Reboot_Data/sharedassets0.resource",
@@ -155,10 +155,10 @@
     {
       "path": "UnityPlayer.dll",
       "size": 33622960,
-      "sha256": "f2c3408598cb56f509441ec7461bfa9fb9b23b642b5be3e8a4017e6b04f6e061",
+      "sha256": "47c4c5c0ff3e53e36a512dc6bf3eaa1a6f7f65e7d611e3c2b5fa81179c0e91db",
       "packed": {
-        "size": 11689513,
-        "sha256": "82d4673d9bc8f8ea02f10dbfc539451dee21ca10c57925956027acde3d1c2658"
+        "size": 11689669,
+        "sha256": "3efce91ce24b502041ca29dc4a5096ca7eca4b00838db1ab53997b7ec8723c0e"
       }
     },
     {
