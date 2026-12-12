@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "exe": "Project Reboot.exe",
   "files": [
     {
@@ -7,17 +7,17 @@
       "size": 5908408,
       "sha256": "31f364f2b3aa1753e7ba9ff912d0721c8f424be5fa14503efddafbb30c635d3b",
       "packed": {
-        "size": 1278189,
-        "sha256": "858eed87c4fb531a9120bbfd83d12b6b768d51df48c5469a4cf3809b8ea6f3b1"
+        "size": 1454604,
+        "sha256": "52b682d16dbaad9a6f934d3344d7c79a704b95b9924a219fb0fda3e02d636db8"
       }
     },
     {
       "path": "GameAssembly.dll",
-      "size": 43904000,
-      "sha256": "8d13117e0b1e27cb17edaccd49178b5a6b990c026d30987db33b6c2b1828c711",
+      "size": 44073984,
+      "sha256": "d955ad61a82bdb727b571d644caeef861a339fec1b906c389470d4cc9a7684f5",
       "packed": {
-        "size": 12440439,
-        "sha256": "680c4635ec12ef1d59242fc7553465adcb1a094493df090a50eb438a13cabafe"
+        "size": 14263038,
+        "sha256": "00b85058f9d8a33b73e83f6e7aac37c06358a7f286654d078fcd1b806a528236"
       }
     },
     {
@@ -25,17 +25,17 @@
       "size": 672256,
       "sha256": "e7705933dab5c5c3d970ae1ff710e3da834abcc5a080ee43d7585c9a8e66e76f",
       "packed": {
-        "size": 170766,
-        "sha256": "78c6377049035051fba1e69869ee2406fb5a44277aff1c376e72948e6275d1c3"
+        "size": 188628,
+        "sha256": "4a85ce96145eead0675d72b60795d4ecc613782de635a14d57014da89239d452"
       }
     },
     {
       "path": "Project Reboot_Data/Plugins/x86_64/lib_burst_generated.dll",
       "size": 63488,
-      "sha256": "713d753424fd5491a596679c43cc01b5c50110d9d19aed5499cb38b4507434ee",
+      "sha256": "c3a91c36af0419801376f264119e7546b99b33ce0fe066bd2fa3a2e05dc8321b",
       "packed": {
-        "size": 19166,
-        "sha256": "a5c57b8c4c4f648807aa77b21697dc25fc1ce506ecb71b2e55d1ce4fbef40795"
+        "size": 21327,
+        "sha256": "eacb15e8892dfcbec73fa3aa5e96f31de178cb53e22558b3a999ad32c9001f93"
       }
     },
     {
@@ -43,17 +43,17 @@
       "size": 5858500,
       "sha256": "d656c46a47e39c4346e1ae506f6cd8328408ff2d97156274d8ac7adf7b844513",
       "packed": {
-        "size": 473842,
-        "sha256": "0f807bceb601750393a657851bb329ae1aff71966609947e08dd27bff6e3f74d"
+        "size": 566629,
+        "sha256": "1f0f3daf64d6d8f8dd9e6af905f3037e0b37b0982b12ab95e25dbf8107e505b6"
       }
     },
     {
       "path": "Project Reboot_Data/RuntimeInitializeOnLoads.json",
-      "size": 3944,
-      "sha256": "a430cd2cb2da02202008ca433d5d4aa0c29ef760f0930dc744ea98b28728738a",
+      "size": 4216,
+      "sha256": "935f6c9dd1fc9c8d95ee341b670d2d143e7f155afd3763443cbbe998b2821849",
       "packed": {
-        "size": 689,
-        "sha256": "a0cd6879ce42714da213c5ff1c71549ebd1b7ac953aa5d533821cb79cbb88701"
+        "size": 754,
+        "sha256": "ec3623dd557ec1a26bc4098ffe3aeb08132d89fbfb41c1a363078d0fb78a85b4"
       }
     },
     {
@@ -61,8 +61,8 @@
       "size": 4872,
       "sha256": "7f54e13dddd82c942c47572b463889ecbcd63de3e317bf398d98d26dcc0ebf79",
       "packed": {
-        "size": 1063,
-        "sha256": "7955ed74e8be072c0887b1efebbec5831eb6b72582de53415abdf25bb394bf59"
+        "size": 1092,
+        "sha256": "5f71d56c7fa9904f88ec32b2cba8f0077efee9fd16a6dbb83453bacba3189dfc"
       }
     },
     {
@@ -70,8 +70,8 @@
       "size": 1410,
       "sha256": "239850f78422a9cf858caafeb4d26d4cf977f680acd93d9aefae3dba010f7013",
       "packed": {
-        "size": 390,
-        "sha256": "a350e95fb355c79971b542f5b649daed51d2035a2a88cd3498a400bac73584be"
+        "size": 404,
+        "sha256": "c6d18733db695b2180667a75b53074f918c5ae855e9347accf109e886baaa4d9"
       }
     },
     {
@@ -79,8 +79,8 @@
       "size": 1623,
       "sha256": "c14d6a81907455c69ce42de2f117ccdbac18ade62daf95602d5f9e71f1602b9c",
       "packed": {
-        "size": 636,
-        "sha256": "08c34e539b7cede5a925d5891484d6520834f445be133050a0a120bd38adf802"
+        "size": 645,
+        "sha256": "f82d2da16785df091713a34e7d2add467baea8a52a842439270fde18ed258d3e"
       }
     },
     {
@@ -91,28 +91,28 @@
     {
       "path": "Project Reboot_Data/boot.config",
       "size": 151,
-      "sha256": "ee65cb8e4f511d6529a93c095caed3fea68078dc74c22d64d9547d317f6a36c9",
+      "sha256": "8bf049e448261420f535e05acefcabf99805fa4568567acb1a65cdb067129246",
       "packed": {
-        "size": 127,
-        "sha256": "0f94bd45ef4653321ed680e5aa360b5ebad5a1f99d2f5812b480687932c7b8ba"
+        "size": 134,
+        "sha256": "f69dc20e709a993fbd6998721094006dac325b7f7551f6d7a2b879509f62a583"
       }
     },
     {
       "path": "Project Reboot_Data/data.unity3d",
-      "size": 67795828,
-      "sha256": "4b365215481974b19f181bf8155e22a36411d1b6de5fa2e54d610e0bbcd47c51",
+      "size": 68255489,
+      "sha256": "ca322c691771e13a6eb495f8ad627e50d762ab375afbb7df37eb8f9f4ffef8be",
       "packed": {
-        "size": 44473488,
-        "sha256": "5b240070c872b1de8ffd2d8562d2218461d5e3c78317eb9aeae8806e96809984"
+        "size": 48053998,
+        "sha256": "d4876f9388a21530e3548f7254ac1f135a1f67046ff636926fdbad03807593d2"
       }
     },
     {
       "path": "Project Reboot_Data/il2cpp_data/Metadata/global-metadata.dat",
-      "size": 9910572,
-      "sha256": "86fea1ff73fc2a49dfb13f10bdeef1db8a394fc0dcf93c38bac268483de31c9e",
+      "size": 9943780,
+      "sha256": "781300082cff347715240dbb8cff51466fa90df9e2378f20b0bcd1113e183c24",
       "packed": {
-        "size": 3923979,
-        "sha256": "cfb48fe793a4223d0ecea9b846de533cb18d37347420707730adc455579cb411"
+        "size": 4698340,
+        "sha256": "d5efa3428c402a42819d1694989c1e21f19bf7b74d16e47befaff32a56b38ee2"
       }
     },
     {
@@ -120,8 +120,8 @@
       "size": 93718,
       "sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49",
       "packed": {
-        "size": 7135,
-        "sha256": "64282d6681b85020f99b1448d4eac7278f17156ab11019b628f95948770bdff7"
+        "size": 7588,
+        "sha256": "50a8ef96409195eb3242ac744dd5c68c855243864c389802509a6285835ed49c"
       }
     },
     {
@@ -129,8 +129,8 @@
       "size": 25453,
       "sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255",
       "packed": {
-        "size": 9438,
-        "sha256": "0d312ecce3cdbe8b0fe4bbaad9a68de3a3198af5bd73cd5fcf28c6cc6b20bb44"
+        "size": 9856,
+        "sha256": "0749bf6ee95475363549a00e1d22ba0b9422a0e962d655dd141f53169a4bffed"
       }
     },
     {
@@ -138,8 +138,8 @@
       "size": 337563,
       "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f",
       "packed": {
-        "size": 118975,
-        "sha256": "a0c26ec2f77f9cb1c74783b6eec06219ab35d32ecdc2993c3c9aebedb8870aab"
+        "size": 124878,
+        "sha256": "e4781ba17161ccc34f251aefc53a4850c89730a0c123b0f3691547c395e7a7a4"
       }
     },
     {
@@ -155,10 +155,10 @@
     {
       "path": "UnityPlayer.dll",
       "size": 33622960,
-      "sha256": "47c4c5c0ff3e53e36a512dc6bf3eaa1a6f7f65e7d611e3c2b5fa81179c0e91db",
+      "sha256": "72cc7cb989f79f93c6c4556a9ea3a1278c5f5d14e45617fae773fec414c33636",
       "packed": {
-        "size": 11689669,
-        "sha256": "3efce91ce24b502041ca29dc4a5096ca7eca4b00838db1ab53997b7ec8723c0e"
+        "size": 13076875,
+        "sha256": "5b20347992d2df5384e98325b7a0872b02b59c177e77efddc997a9d406f5ca5d"
       }
     },
     {
@@ -166,8 +166,8 @@
       "size": 228776,
       "sha256": "a8d22fbdc730a320ab9feeee5226558f370bb0919e8e4de61f6a0c00d4c67c67",
       "packed": {
-        "size": 104053,
-        "sha256": "f79056db3f965b876b0bb3c7af582e97919de5cb9022d7c62bfc2ed65c7f793c"
+        "size": 112094,
+        "sha256": "6853ee41a218be609d4b87b04240dec9c1e75fb49742d90485c2d1aed84647e2"
       }
     }
   ]
